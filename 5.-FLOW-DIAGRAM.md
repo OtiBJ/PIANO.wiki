@@ -1,0 +1,1 @@
+In this flow diagram we show the graphical representation of our computer program by the sequence of steps needed to achieve the main function. 
